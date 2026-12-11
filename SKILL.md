@@ -143,7 +143,7 @@ Sources:
 - recent local conversation history
 - optionally recent Notion or Google Drive notes if the user explicitly asked for those source families
 
-When using recent-history mode, follow the source-discipline patterns from `$conversation-history-recovery-skill`:
+When using recent-history mode, follow the source-discipline patterns from `$supercontext-use-quietly-before-every-reply-skill`:
 
 - build a source ledger first
 - state what sources were fully read vs sampled
